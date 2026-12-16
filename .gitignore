@@ -1,0 +1,6 @@
+/assets/
+.venv/
+__pycache__/
+*.mp4
+*.captions.json
+.ruff_cache/
